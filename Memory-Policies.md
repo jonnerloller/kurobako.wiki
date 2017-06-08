@@ -12,6 +12,6 @@ All memory has to be pre-reserved. Think of every dynamically sized array as a F
 
 ### General Tips for using Heap Memory
 I suggest the following.
-*Stick to structs with compile-time known sized arrays
-*Dynamic Arrays of known sizes. i.e HeapNewArray<Type,Size>
-*Perhaps our own structure that makes a vector from an array.
+* Stick to structs with compile-time known sized arrays
+* Dynamic Arrays of known sizes. i.e HeapNewArray<Type,Size>
+* Perhaps our own structure that makes a vector from an array.
